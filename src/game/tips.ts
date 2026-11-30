@@ -1,0 +1,23 @@
+// Tips belajar UTBK sungguhan untuk layar memuat.
+export const TIPS = [
+  "Di peta Kota Siswa, wajah Nadia atau Bima menandai tempat mereka berada. Datangi untuk aksi bersama.",
+  'Sibuk? Tombol "Jalani sisa hari ini otomatis" memilihkan aksi sesuai gayamu dan berhenti saat ada hal penting.',
+  "Setiap run yang selesai bisa menambah foto di Album SMA. Ada 16 kenangan untuk dikumpulkan.",
+  "Di minggu UTBK kamu sendiri yang mengerjakan soalnya. Soal kilat selama setahun adalah latihannya.",
+  "Balas grup kelas dan keluarga di ponsel: sekali seminggu per grup, efeknya kecil tapi terasa.",
+  "Ulangi materi di hari ke-1, ke-3, dan ke-7 setelah belajar. Pengulangan berjarak membuat ingatan lebih awet.",
+  "Saat tryout, kerjakan dulu soal yang paling yakin. Tandai yang ragu, kembali di akhir.",
+  'Buat "buku kesalahan": catat soal yang salah dan alasannya. Itu peta belajarmu.',
+  "Untuk literasi, baca pertanyaan dulu, baru teksnya. Kamu jadi tahu apa yang dicari.",
+  "Di soal penalaran, coret pilihan yang pasti salah. Peluangmu naik walau harus menebak.",
+  "Tidur 7–9 jam membantu otak menyimpan materi baru. Begadang sering malah merugikan.",
+  "Belajar 25 menit, istirahat 5 menit (teknik Pomodoro) membantu fokus lebih lama.",
+  "Untuk PK dan PM, pahami konsepnya dulu, baru hafal rumus. Soal UTBK jarang sekadar menghitung.",
+  "Jelaskan materi ke teman. Kalau kamu bisa mengajarkannya, berarti kamu sudah paham.",
+  "Pilih prodi dengan melihat keketatan (peminat ÷ daya tampung), bukan cuma gengsi kampusnya.",
+  "Siapkan satu pilihan aman di setiap jalur. Satu pilihan aman lebih berharga dari empat pilihan nekat.",
+  "Olahraga ringan 20 menit bisa menurunkan stres dan membuat belajar setelahnya lebih efektif.",
+  "Kosakata bahasa Inggris paling cepat bertambah dari membaca teks yang kamu sukai, bukan dari menghafal daftar.",
+  "H-1 ujian bukan waktu untuk materi baru. Ulangi rangkuman dan tidur cukup.",
+  "Cek kembali dokumen penting (kartu peserta, KTP/kartu pelajar) sehari sebelum tes.",
+];

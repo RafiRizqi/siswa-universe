@@ -1,0 +1,287 @@
+{
+  "baseline": {
+    "umum": {
+      "sebaran": [
+        {
+          "kategori": "PTN 1",
+          "Porsi pemain": "2.9%",
+          "Kursi tersedia": "3.0%",
+          "Keterisian kursi": "97.5%"
+        },
+        {
+          "kategori": "PTN 2",
+          "Porsi pemain": "6.3%",
+          "Kursi tersedia": "7.0%",
+          "Keterisian kursi": "89.6%"
+        },
+        {
+          "kategori": "PTN 3",
+          "Porsi pemain": "9.6%",
+          "Kursi tersedia": "12.0%",
+          "Keterisian kursi": "79.8%"
+        },
+        {
+          "kategori": "PTN 4",
+          "Porsi pemain": "10.1%",
+          "Kursi tersedia": "15.0%",
+          "Keterisian kursi": "67.5%"
+        },
+        {
+          "kategori": "PTN 5",
+          "Porsi pemain": "4.0%",
+          "Kursi tersedia": "5.0%",
+          "Keterisian kursi": "79.0%"
+        },
+        {
+          "kategori": "PTN SV",
+          "Porsi pemain": "5.0%",
+          "Kursi tersedia": "5.0%",
+          "Keterisian kursi": "100.0%"
+        },
+        {
+          "kategori": "PTN 6",
+          "Porsi pemain": "12.8%",
+          "Kursi tersedia": "13.0%",
+          "Keterisian kursi": "98.5%"
+        },
+        {
+          "kategori": "PTS 1",
+          "Porsi pemain": "2.0%",
+          "Kursi tersedia": "2.0%",
+          "Keterisian kursi": "100.0%"
+        },
+        {
+          "kategori": "PTS 2",
+          "Porsi pemain": "3.9%",
+          "Kursi tersedia": "4.0%",
+          "Keterisian kursi": "98.1%"
+        },
+        {
+          "kategori": "PTS 3",
+          "Porsi pemain": "3.3%",
+          "Kursi tersedia": "6.0%",
+          "Keterisian kursi": "55.0%"
+        },
+        {
+          "kategori": "PTS 4",
+          "Porsi pemain": "6.9%",
+          "Kursi tersedia": "8.0%",
+          "Keterisian kursi": "86.6%"
+        },
+        {
+          "kategori": "PTS 5",
+          "Porsi pemain": "7.9%",
+          "Kursi tersedia": "10.0%",
+          "Keterisian kursi": "78.8%"
+        },
+        {
+          "kategori": "PTS 6",
+          "Porsi pemain": "4.1%",
+          "Kursi tersedia": "tanpa batas",
+          "Keterisian kursi": "-"
+        },
+        {
+          "kategori": "Tidak diterima",
+          "Porsi pemain": "21.2%",
+          "Kursi tersedia": "-",
+          "Keterisian kursi": "-"
+        }
+      ],
+      "jalur": {
+        "PTS": "28.1%",
+        "SNBT": "23.2%",
+        "Mandiri": "17.9%",
+        "SNBP": "9.5%"
+      }
+    },
+    "belajar": [
+      {
+        "kelompok": "optimal",
+        "n": 1355,
+        "PTN": "57.3%",
+        "PTN Tier 1-2": "14.5%",
+        "Nilai hasil": "3.8",
+        "Rata UTBK": 1944,
+        "Pernah burnout": "19.4%"
+      },
+      {
+        "kelompok": "merata",
+        "n": 1295,
+        "PTN": "48.9%",
+        "PTN Tier 1-2": "8.0%",
+        "Nilai hasil": "3.2",
+        "Rata UTBK": 1977,
+        "Pernah burnout": "22.2%"
+      },
+      {
+        "kelompok": "fokus",
+        "n": 1350,
+        "PTN": "45.6%",
+        "PTN Tier 1-2": "5.0%",
+        "Nilai hasil": "2.8",
+        "Rata UTBK": 1826,
+        "Pernah burnout": "20.7%"
+      }
+    ],
+    "waktu": [
+      {
+        "kelompok": "bimbel",
+        "n": 818,
+        "PTN": "68.1%",
+        "PTN Tier 1-2": "20.5%",
+        "Nilai hasil": "4.8",
+        "Rata UTBK": 2033,
+        "Pernah burnout": "0.1%"
+      },
+      {
+        "kelompok": "seimbang",
+        "n": 792,
+        "PTN": "64.4%",
+        "PTN Tier 1-2": "15.0%",
+        "Nilai hasil": "4.4",
+        "Rata UTBK": 2010,
+        "Pernah burnout": "0.0%"
+      },
+      {
+        "kelompok": "santai",
+        "n": 757,
+        "PTN": "49.7%",
+        "PTN Tier 1-2": "2.4%",
+        "Nilai hasil": "2.8",
+        "Rata UTBK": 1906,
+        "Pernah burnout": "0.0%"
+      },
+      {
+        "kelompok": "snbp",
+        "n": 799,
+        "PTN": "46.9%",
+        "PTN Tier 1-2": "7.9%",
+        "Nilai hasil": "2.8",
+        "Rata UTBK": 1795,
+        "Pernah burnout": "0.0%"
+      },
+      {
+        "kelompok": "ambis",
+        "n": 834,
+        "PTN": "24.9%",
+        "PTN Tier 1-2": "0.0%",
+        "Nilai hasil": "1.6",
+        "Rata UTBK": 1795,
+        "Pernah burnout": "99.4%"
+      }
+    ],
+    "pilih": [
+      {
+        "kelompok": "realistis",
+        "n": 1351,
+        "PTN": "65.6%",
+        "PTN Tier 1-2": "9.0%",
+        "Nilai hasil": "3.7",
+        "Rata UTBK": 1921,
+        "Pernah burnout": "20.3%"
+      },
+      {
+        "kelompok": "cariSepi",
+        "n": 1330,
+        "PTN": "64.6%",
+        "PTN Tier 1-2": "6.9%",
+        "Nilai hasil": "3.7",
+        "Rata UTBK": 1918,
+        "Pernah burnout": "20.4%"
+      },
+      {
+        "kelompok": "nekat",
+        "n": 1319,
+        "PTN": "21.3%",
+        "PTN Tier 1-2": "11.7%",
+        "Nilai hasil": "2.4",
+        "Rata UTBK": 1907,
+        "Pernah burnout": "21.6%"
+      }
+    ],
+    "ekonomi": [
+      {
+        "kelompok": "2",
+        "n": 1022,
+        "PTN": "56.3%",
+        "PTN Tier 1-2": "7.5%",
+        "Nilai hasil": "3.5",
+        "Rata UTBK": 1918,
+        "Pernah burnout": "20.9%"
+      },
+      {
+        "kelompok": "1",
+        "n": 616,
+        "PTN": "60.9%",
+        "PTN Tier 1-2": "7.0%",
+        "Nilai hasil": "3.3",
+        "Rata UTBK": 1933,
+        "Pernah burnout": "19.6%"
+      },
+      {
+        "kelompok": "3",
+        "n": 1355,
+        "PTN": "47.0%",
+        "PTN Tier 1-2": "11.9%",
+        "Nilai hasil": "3.3",
+        "Rata UTBK": 1911,
+        "Pernah burnout": "20.6%"
+      },
+      {
+        "kelompok": "4",
+        "n": 701,
+        "PTN": "46.5%",
+        "PTN Tier 1-2": "9.3%",
+        "Nilai hasil": "3.2",
+        "Rata UTBK": 1912,
+        "Pernah burnout": "21.4%"
+      },
+      {
+        "kelompok": "5",
+        "n": 306,
+        "PTN": "36.9%",
+        "PTN Tier 1-2": "7.2%",
+        "Nilai hasil": "2.7",
+        "Rata UTBK": 1899,
+        "Pernah burnout": "21.6%"
+      }
+    ],
+    "batas": [
+      {
+        "tier": "1",
+        "Prodi penuh": 56,
+        "Batas rata-rata (persentil)": "P99"
+      },
+      {
+        "tier": "2",
+        "Prodi penuh": 93,
+        "Batas rata-rata (persentil)": "P96"
+      },
+      {
+        "tier": "3",
+        "Prodi penuh": 146,
+        "Batas rata-rata (persentil)": "P89"
+      },
+      {
+        "tier": "4",
+        "Prodi penuh": 185,
+        "Batas rata-rata (persentil)": "P64"
+      },
+      {
+        "tier": "5",
+        "Prodi penuh": 15,
+        "Batas rata-rata (persentil)": "P51"
+      },
+      {
+        "tier": "6",
+        "Prodi penuh": 29,
+        "Batas rata-rata (persentil)": "P44"
+      },
+      {
+        "tier": "SV",
+        "Prodi penuh": 63,
+        "Batas rata-rata (persentil)": "P90"
+      }
+    ]
+  }
+}

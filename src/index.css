@@ -1,0 +1,188 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-kuning: #ffd43b;
+  --color-kuning-muda: #ffe58a;
+  --color-navy: #13183a;
+  --color-koral: #ff6b57;
+  --color-koral-muda: #ffe2dd;
+  --color-tosca: #2ec4b6;
+  --color-tosca-muda: #d6f5f1;
+  --color-tosca-tua: #0b7268;
+  --color-indigo: #2b2a6b;
+  --color-abu: #f1f2f7;
+  --color-biru-muda: #d6e6ff;
+  --color-ungu-muda: #e9dcff;
+  --color-ungu: #6a3fc9;
+  --color-redup: #4b5275;
+  --font-display: 'Bricolage Grotesque Variable', 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-sans: 'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    background: var(--color-kuning);
+    color: var(--color-navy);
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+  }
+  button {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-navy);
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .kartu {
+    @apply rounded-3xl border-[3px] border-navy bg-white shadow-[5px_5px_0_var(--color-navy)];
+  }
+  .tombol {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-2xl border-[3px] border-navy bg-navy px-5 font-display text-lg font-extrabold text-kuning shadow-[4px_4px_0_var(--color-koral)] transition active:translate-x-[2px] active:translate-y-[2px] active:shadow-[2px_2px_0_var(--color-koral)] disabled:opacity-40;
+  }
+  .tombol-sekunder {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-2xl border-[3px] border-navy bg-white px-4 font-bold text-navy transition active:translate-y-[1px];
+  }
+  .chip {
+    @apply inline-flex items-center rounded-full border-2 border-navy px-3 py-1 text-sm font-bold;
+  }
+}
+
+@keyframes sv-stamp {
+  0% { transform: rotate(-6deg) scale(2.2); opacity: 0; }
+  60% { transform: rotate(-6deg) scale(0.92); opacity: 1; }
+  100% { transform: rotate(-6deg) scale(1); opacity: 1; }
+}
+@keyframes sv-pop {
+  0% { transform: scale(0.6); opacity: 0; }
+  70% { transform: scale(1.05); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes sv-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+@keyframes sv-naik {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+@keyframes sv-grow {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+.anim-stamp { animation: sv-stamp 0.7s cubic-bezier(0.2, 1.4, 0.4, 1) 0.15s both; }
+.anim-pop { animation: sv-pop 0.45s ease-out both; }
+.anim-bob { animation: sv-bob 2.4s ease-in-out infinite; }
+.anim-naik { animation: sv-naik 0.3s ease-out both; }
+.anim-grow { transform-origin: left; animation: sv-grow 1s ease-out 0.6s both; }
+@keyframes sv-kilau-efek {
+  0% { transform: scale(1); opacity: 0.9; }
+  100% { transform: scale(1.08); opacity: 0; }
+}
+.anim-kilau { position: relative; }
+.anim-kilau::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: -4px;
+  border-radius: inherit;
+  border: 4px solid rgba(255, 212, 59, 0.95);
+  animation: sv-kilau-efek 1.2s ease-out 3 both;
+}
+.tanpa-animasi *, .tanpa-animasi *::before, .tanpa-animasi *::after { animation: none !important; transition: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* ---- animasi panggung */
+@keyframes sv-kedip { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+.anim-kedip { animation: sv-kedip 2.2s ease-in-out infinite; }
+@keyframes sv-jalan {
+  0% { transform: translateX(-90px); opacity: 0.4; }
+  100% { transform: translateX(0); opacity: 1; }
+}
+.anim-jalan { animation: sv-jalan 0.7s ease-out both; }
+@keyframes sv-kerja {
+  0%, 100% { transform: translateY(0) rotate(0); }
+  25% { transform: translateY(-6px) rotate(-2deg); }
+  75% { transform: translateY(-6px) rotate(2deg); }
+}
+.anim-kerja { animation: sv-kerja 0.5s ease-in-out infinite; }
+@keyframes sv-zzz {
+  0% { transform: translate(0, 0); opacity: 0; }
+  30% { opacity: 1; }
+  100% { transform: translate(10px, -22px); opacity: 0; }
+}
+.anim-zzz { animation: sv-zzz 2s ease-out infinite; }
+@keyframes sv-lompat {
+  0% { transform: scale(0.4) translateY(10px); opacity: 0; }
+  30% { transform: scale(1.15) translateY(-8px); opacity: 1; }
+  60% { transform: scale(1) translateY(0); }
+  80% { transform: translateY(-6px); }
+  100% { transform: translateY(0); opacity: 1; }
+}
+.anim-lompat { animation: sv-lompat 0.9s ease-out both; }
+@keyframes sv-hujan { from { transform: translateY(0); opacity: 0.9; } to { transform: translateY(260px); opacity: 0.3; } }
+.anim-hujan { animation: sv-hujan 0.9s linear infinite; }
+@keyframes sv-detak { 0%, 100% { transform: scale(1); } 15% { transform: scale(1.25); } 30% { transform: scale(1); } 45% { transform: scale(1.18); } }
+.anim-detak { animation: sv-detak 0.75s ease-in-out infinite; }
+@keyframes sv-kedip-pelan { 0%, 100% { opacity: 1; } 50% { opacity: 0.6; } }
+.anim-kedip-pelan { animation: sv-kedip-pelan 2.4s ease-in-out infinite; }
+@keyframes sv-isi { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.anim-isi { transform-origin: left; animation-name: sv-isi; animation-timing-function: linear; animation-fill-mode: both; }
+
+/* ---- animasi tambahan */
+@keyframes sv-melayang {
+  0% { transform: translateY(12px) scale(0.8); opacity: 0; }
+  15% { transform: translateY(0) scale(1); opacity: 1; }
+  75% { opacity: 1; }
+  100% { transform: translateY(-46px); opacity: 0; }
+}
+.anim-melayang { animation: sv-melayang 1.9s ease-out both; }
+@keyframes sv-konfeti {
+  0% { transform: translateY(0) rotate(var(--putar, 0deg)); opacity: 1; }
+  100% { transform: translateY(110vh) rotate(calc(var(--putar, 0deg) + 720deg)); opacity: 0.9; }
+}
+.anim-konfeti { animation-name: sv-konfeti; animation-timing-function: cubic-bezier(0.3, 0.4, 0.6, 1); animation-fill-mode: both; }
+@keyframes sv-sobek {
+  0% { transform: rotate(0) translate(0, 0); opacity: 1; }
+  100% { transform: rotate(-24deg) translate(-60%, 80%); opacity: 0; }
+}
+.anim-sobek { animation: sv-sobek 0.7s ease-in 0.15s both; transform-origin: top right; }
+@keyframes sv-getar {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-4px); }
+  75% { transform: translateX(4px); }
+}
+.anim-getar { animation: sv-getar 0.25s ease-in-out 3; }
+@keyframes sv-sorot-efek {
+  0%, 100% { transform: scale(1); opacity: 0.85; }
+  50% { transform: scale(1.06); opacity: 0; }
+}
+.anim-sorot { position: relative; }
+.anim-sorot::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: -4px;
+  border-radius: inherit;
+  border: 3px solid rgba(255, 107, 87, 0.85);
+  animation: sv-sorot-efek 1.4s ease-out infinite;
+}
+
+/* ---- aksesibilitas: ukuran teks & kontras tinggi */
+html.teks-besar { font-size: 112.5%; }
+html.teks-sangat-besar { font-size: 125%; }
+html.kontras {
+  --color-redup: #262b45;
+  --color-abu: #e6e8f0;
+}
+html.kontras .text-redup { color: #262b45; }
+html.kontras .kartu, html.kontras .tombol-sekunder, html.kontras .chip { border-width: 3px; }
+html.kontras a, html.kontras button.underline { text-decoration-thickness: 2px; }

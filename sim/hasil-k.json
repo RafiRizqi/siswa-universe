@@ -1,0 +1,120 @@
+{
+  "k": {
+    "100": [
+      {
+        "kelompok": "optimal",
+        "n": 1019,
+        "PTN": "54.8%",
+        "PTN Tier 1-2": "13.8%",
+        "Nilai hasil": "3.8",
+        "Rata UTBK": 1488,
+        "Pernah burnout": "19.9%"
+      },
+      {
+        "kelompok": "merata",
+        "n": 976,
+        "PTN": "47.4%",
+        "PTN Tier 1-2": "7.3%",
+        "Nilai hasil": "3.1",
+        "Rata UTBK": 1504,
+        "Pernah burnout": "20.0%"
+      },
+      {
+        "kelompok": "fokus",
+        "n": 1005,
+        "PTN": "41.4%",
+        "PTN Tier 1-2": "4.4%",
+        "Nilai hasil": "2.7",
+        "Rata UTBK": 1419,
+        "Pernah burnout": "20.3%"
+      }
+    ],
+    "300": [
+      {
+        "kelompok": "optimal",
+        "n": 1019,
+        "PTN": "57.1%",
+        "PTN Tier 1-2": "14.0%",
+        "Nilai hasil": "3.8",
+        "Rata UTBK": 1781,
+        "Pernah burnout": "20.0%"
+      },
+      {
+        "kelompok": "merata",
+        "n": 976,
+        "PTN": "49.8%",
+        "PTN Tier 1-2": "7.7%",
+        "Nilai hasil": "3.2",
+        "Rata UTBK": 1819,
+        "Pernah burnout": "19.9%"
+      },
+      {
+        "kelompok": "fokus",
+        "n": 1005,
+        "PTN": "44.2%",
+        "PTN Tier 1-2": "4.5%",
+        "Nilai hasil": "2.8",
+        "Rata UTBK": 1684,
+        "Pernah burnout": "20.3%"
+      }
+    ],
+    "1000": [
+      {
+        "kelompok": "optimal",
+        "n": 1019,
+        "PTN": "55.3%",
+        "PTN Tier 1-2": "13.6%",
+        "Nilai hasil": "3.8",
+        "Rata UTBK": 2048,
+        "Pernah burnout": "20.0%"
+      },
+      {
+        "kelompok": "fokus",
+        "n": 1005,
+        "PTN": "47.8%",
+        "PTN Tier 1-2": "7.8%",
+        "Nilai hasil": "3.2",
+        "Rata UTBK": 1983,
+        "Pernah burnout": "20.3%"
+      },
+      {
+        "kelompok": "merata",
+        "n": 976,
+        "PTN": "47.6%",
+        "PTN Tier 1-2": "4.9%",
+        "Nilai hasil": "2.9",
+        "Rata UTBK": 2105,
+        "Pernah burnout": "20.0%"
+      }
+    ],
+    "Infinity": [
+      {
+        "kelompok": "optimal",
+        "n": 1019,
+        "PTN": "57.2%",
+        "PTN Tier 1-2": "15.9%",
+        "Nilai hasil": "4.0",
+        "Rata UTBK": 2333,
+        "Pernah burnout": "20.0%"
+      },
+      {
+        "kelompok": "fokus",
+        "n": 1005,
+        "PTN": "54.0%",
+        "PTN Tier 1-2": "8.6%",
+        "Nilai hasil": "3.6",
+        "Rata UTBK": 2339,
+        "Pernah burnout": "20.2%"
+      },
+      {
+        "kelompok": "merata",
+        "n": 976,
+        "PTN": "37.8%",
+        "PTN Tier 1-2": "2.3%",
+        "Nilai hasil": "2.4",
+        "Rata UTBK": 2341,
+        "Pernah burnout": "20.1%"
+      }
+    ]
+  }
+}

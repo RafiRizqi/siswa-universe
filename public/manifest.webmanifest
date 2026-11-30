@@ -1,0 +1,16 @@
+{
+  "name": "Siswa Verse",
+  "short_name": "Siswa Verse",
+  "description": "Simulasi kelas 12 dan seleksi masuk PTN versi Indonesia.",
+  "lang": "id",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFD43B",
+  "theme_color": "#FFD43B",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

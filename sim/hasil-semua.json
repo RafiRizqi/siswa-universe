@@ -1,0 +1,783 @@
+{
+  "baseline": {
+    "umum": {
+      "sebaran": [
+        {
+          "kategori": "PTN 1",
+          "Porsi pemain": "3.0%",
+          "Kursi tersedia": "3.0%",
+          "Keterisian kursi": "99.2%"
+        },
+        {
+          "kategori": "PTN 2",
+          "Porsi pemain": "6.3%",
+          "Kursi tersedia": "7.0%",
+          "Keterisian kursi": "89.6%"
+        },
+        {
+          "kategori": "PTN 3",
+          "Porsi pemain": "8.8%",
+          "Kursi tersedia": "12.0%",
+          "Keterisian kursi": "73.8%"
+        },
+        {
+          "kategori": "PTN 4",
+          "Porsi pemain": "10.8%",
+          "Kursi tersedia": "15.0%",
+          "Keterisian kursi": "71.7%"
+        },
+        {
+          "kategori": "PTN 5",
+          "Porsi pemain": "4.1%",
+          "Kursi tersedia": "5.0%",
+          "Keterisian kursi": "82.0%"
+        },
+        {
+          "kategori": "PTN SV",
+          "Porsi pemain": "4.9%",
+          "Kursi tersedia": "5.0%",
+          "Keterisian kursi": "98.0%"
+        },
+        {
+          "kategori": "PTN 6",
+          "Porsi pemain": "12.8%",
+          "Kursi tersedia": "13.0%",
+          "Keterisian kursi": "98.1%"
+        },
+        {
+          "kategori": "PTS 1",
+          "Porsi pemain": "2.0%",
+          "Kursi tersedia": "2.0%",
+          "Keterisian kursi": "100.0%"
+        },
+        {
+          "kategori": "PTS 2",
+          "Porsi pemain": "3.9%",
+          "Kursi tersedia": "4.0%",
+          "Keterisian kursi": "97.5%"
+        },
+        {
+          "kategori": "PTS 3",
+          "Porsi pemain": "3.3%",
+          "Kursi tersedia": "6.0%",
+          "Keterisian kursi": "54.2%"
+        },
+        {
+          "kategori": "PTS 4",
+          "Porsi pemain": "5.3%",
+          "Kursi tersedia": "8.0%",
+          "Keterisian kursi": "65.9%"
+        },
+        {
+          "kategori": "PTS 5",
+          "Porsi pemain": "7.6%",
+          "Kursi tersedia": "10.0%",
+          "Keterisian kursi": "76.3%"
+        },
+        {
+          "kategori": "PTS 6",
+          "Porsi pemain": "3.3%",
+          "Kursi tersedia": "tanpa batas",
+          "Keterisian kursi": "-"
+        },
+        {
+          "kategori": "Tidak diterima",
+          "Porsi pemain": "24.1%",
+          "Kursi tersedia": "-",
+          "Keterisian kursi": "-"
+        }
+      ],
+      "jalur": {
+        "SNBP": "8.9%",
+        "SNBT": "25.1%",
+        "PTS": "25.4%",
+        "Mandiri": "16.6%"
+      }
+    },
+    "belajar": [
+      {
+        "kelompok": "optimal",
+        "n": 1355,
+        "PTN": "57.8%",
+        "PTN Tier 1-2": "14.4%",
+        "Nilai hasil": "3.8",
+        "Rata UTBK": 1788,
+        "Pernah burnout": "19.1%"
+      },
+      {
+        "kelompok": "merata",
+        "n": 1295,
+        "PTN": "48.8%",
+        "PTN Tier 1-2": "7.4%",
+        "Nilai hasil": "3.1",
+        "Rata UTBK": 1817,
+        "Pernah burnout": "22.1%"
+      },
+      {
+        "kelompok": "fokus",
+        "n": 1350,
+        "PTN": "45.1%",
+        "PTN Tier 1-2": "5.9%",
+        "Nilai hasil": "2.8",
+        "Rata UTBK": 1676,
+        "Pernah burnout": "20.8%"
+      }
+    ],
+    "waktu": [
+      {
+        "kelompok": "bimbel",
+        "n": 818,
+        "PTN": "71.1%",
+        "PTN Tier 1-2": "24.9%",
+        "Nilai hasil": "5.2",
+        "Rata UTBK": 1886,
+        "Pernah burnout": "0.0%"
+      },
+      {
+        "kelompok": "seimbang",
+        "n": 792,
+        "PTN": "54.2%",
+        "PTN Tier 1-2": "10.1%",
+        "Nilai hasil": "3.7",
+        "Rata UTBK": 1831,
+        "Pernah burnout": "0.0%"
+      },
+      {
+        "kelompok": "santai",
+        "n": 757,
+        "PTN": "50.1%",
+        "PTN Tier 1-2": "1.8%",
+        "Nilai hasil": "2.7",
+        "Rata UTBK": 1744,
+        "Pernah burnout": "0.0%"
+      },
+      {
+        "kelompok": "snbp",
+        "n": 799,
+        "PTN": "46.7%",
+        "PTN Tier 1-2": "8.1%",
+        "Nilai hasil": "2.7",
+        "Rata UTBK": 1629,
+        "Pernah burnout": "0.0%"
+      },
+      {
+        "kelompok": "ambis",
+        "n": 834,
+        "PTN": "31.3%",
+        "PTN Tier 1-2": "0.8%",
+        "Nilai hasil": "1.8",
+        "Rata UTBK": 1665,
+        "Pernah burnout": "99.0%"
+      }
+    ],
+    "pilih": [
+      {
+        "kelompok": "realistis",
+        "n": 1351,
+        "PTN": "68.5%",
+        "PTN Tier 1-2": "10.6%",
+        "Nilai hasil": "3.9",
+        "Rata UTBK": 1767,
+        "Pernah burnout": "20.2%"
+      },
+      {
+        "kelompok": "cariSepi",
+        "n": 1330,
+        "PTN": "65.6%",
+        "PTN Tier 1-2": "7.1%",
+        "Nilai hasil": "3.7",
+        "Rata UTBK": 1763,
+        "Pernah burnout": "20.5%"
+      },
+      {
+        "kelompok": "nekat",
+        "n": 1319,
+        "PTN": "17.2%",
+        "PTN Tier 1-2": "10.0%",
+        "Nilai hasil": "2.0",
+        "Rata UTBK": 1750,
+        "Pernah burnout": "21.3%"
+      }
+    ],
+    "ekonomi": [
+      {
+        "kelompok": "2",
+        "n": 1022,
+        "PTN": "57.1%",
+        "PTN Tier 1-2": "8.2%",
+        "Nilai hasil": "3.5",
+        "Rata UTBK": 1762,
+        "Pernah burnout": "20.9%"
+      },
+      {
+        "kelompok": "1",
+        "n": 616,
+        "PTN": "60.6%",
+        "PTN Tier 1-2": "7.0%",
+        "Nilai hasil": "3.3",
+        "Rata UTBK": 1772,
+        "Pernah burnout": "19.6%"
+      },
+      {
+        "kelompok": "3",
+        "n": 1355,
+        "PTN": "46.1%",
+        "PTN Tier 1-2": "12.2%",
+        "Nilai hasil": "3.2",
+        "Rata UTBK": 1759,
+        "Pernah burnout": "20.4%"
+      },
+      {
+        "kelompok": "4",
+        "n": 701,
+        "PTN": "47.1%",
+        "PTN Tier 1-2": "7.8%",
+        "Nilai hasil": "3.1",
+        "Rata UTBK": 1749,
+        "Pernah burnout": "21.1%"
+      },
+      {
+        "kelompok": "5",
+        "n": 306,
+        "PTN": "36.6%",
+        "PTN Tier 1-2": "7.5%",
+        "Nilai hasil": "2.6",
+        "Rata UTBK": 1753,
+        "Pernah burnout": "21.9%"
+      }
+    ],
+    "batas": [
+      {
+        "tier": "1",
+        "Prodi penuh": 56,
+        "Batas rata-rata (persentil)": "P99"
+      },
+      {
+        "tier": "2",
+        "Prodi penuh": 92,
+        "Batas rata-rata (persentil)": "P97"
+      },
+      {
+        "tier": "3",
+        "Prodi penuh": 141,
+        "Batas rata-rata (persentil)": "P88"
+      },
+      {
+        "tier": "4",
+        "Prodi penuh": 216,
+        "Batas rata-rata (persentil)": "P66"
+      },
+      {
+        "tier": "5",
+        "Prodi penuh": 19,
+        "Batas rata-rata (persentil)": "P53"
+      },
+      {
+        "tier": "6",
+        "Prodi penuh": 30,
+        "Batas rata-rata (persentil)": "P43"
+      },
+      {
+        "tier": "SV",
+        "Prodi penuh": 60,
+        "Batas rata-rata (persentil)": "P91"
+      }
+    ]
+  },
+  "k": {
+    "100": [
+      {
+        "kelompok": "optimal",
+        "n": 1019,
+        "PTN": "54.8%",
+        "PTN Tier 1-2": "13.8%",
+        "Nilai hasil": "3.8",
+        "Rata UTBK": 1488,
+        "Pernah burnout": "19.9%"
+      },
+      {
+        "kelompok": "merata",
+        "n": 976,
+        "PTN": "47.4%",
+        "PTN Tier 1-2": "7.3%",
+        "Nilai hasil": "3.1",
+        "Rata UTBK": 1504,
+        "Pernah burnout": "20.0%"
+      },
+      {
+        "kelompok": "fokus",
+        "n": 1005,
+        "PTN": "41.4%",
+        "PTN Tier 1-2": "4.4%",
+        "Nilai hasil": "2.7",
+        "Rata UTBK": 1419,
+        "Pernah burnout": "20.3%"
+      }
+    ],
+    "300": [
+      {
+        "kelompok": "optimal",
+        "n": 1019,
+        "PTN": "57.1%",
+        "PTN Tier 1-2": "14.0%",
+        "Nilai hasil": "3.8",
+        "Rata UTBK": 1781,
+        "Pernah burnout": "20.0%"
+      },
+      {
+        "kelompok": "merata",
+        "n": 976,
+        "PTN": "49.8%",
+        "PTN Tier 1-2": "7.7%",
+        "Nilai hasil": "3.2",
+        "Rata UTBK": 1819,
+        "Pernah burnout": "19.9%"
+      },
+      {
+        "kelompok": "fokus",
+        "n": 1005,
+        "PTN": "44.2%",
+        "PTN Tier 1-2": "4.5%",
+        "Nilai hasil": "2.8",
+        "Rata UTBK": 1684,
+        "Pernah burnout": "20.3%"
+      }
+    ],
+    "1000": [
+      {
+        "kelompok": "optimal",
+        "n": 1019,
+        "PTN": "55.3%",
+        "PTN Tier 1-2": "13.6%",
+        "Nilai hasil": "3.8",
+        "Rata UTBK": 2048,
+        "Pernah burnout": "20.0%"
+      },
+      {
+        "kelompok": "fokus",
+        "n": 1005,
+        "PTN": "47.8%",
+        "PTN Tier 1-2": "7.8%",
+        "Nilai hasil": "3.2",
+        "Rata UTBK": 1983,
+        "Pernah burnout": "20.3%"
+      },
+      {
+        "kelompok": "merata",
+        "n": 976,
+        "PTN": "47.6%",
+        "PTN Tier 1-2": "4.9%",
+        "Nilai hasil": "2.9",
+        "Rata UTBK": 2105,
+        "Pernah burnout": "20.0%"
+      }
+    ],
+    "Infinity": [
+      {
+        "kelompok": "optimal",
+        "n": 1019,
+        "PTN": "57.2%",
+        "PTN Tier 1-2": "15.9%",
+        "Nilai hasil": "4.0",
+        "Rata UTBK": 2333,
+        "Pernah burnout": "20.0%"
+      },
+      {
+        "kelompok": "fokus",
+        "n": 1005,
+        "PTN": "54.0%",
+        "PTN Tier 1-2": "8.6%",
+        "Nilai hasil": "3.6",
+        "Rata UTBK": 2339,
+        "Pernah burnout": "20.2%"
+      },
+      {
+        "kelompok": "merata",
+        "n": 976,
+        "PTN": "37.8%",
+        "PTN Tier 1-2": "2.3%",
+        "Nilai hasil": "2.4",
+        "Rata UTBK": 2341,
+        "Pernah burnout": "20.1%"
+      }
+    ]
+  },
+  "n": {
+    "50": {
+      "sebaran": [
+        {
+          "kategori": "PTN 1",
+          "Porsi pemain": "2.0%",
+          "Kursi tersedia": "4.0%",
+          "Keterisian kursi": "50.0%"
+        },
+        {
+          "kategori": "PTN 2",
+          "Porsi pemain": "6.0%",
+          "Kursi tersedia": "8.0%",
+          "Keterisian kursi": "75.0%"
+        },
+        {
+          "kategori": "PTN 3",
+          "Porsi pemain": "8.7%",
+          "Kursi tersedia": "12.0%",
+          "Keterisian kursi": "72.2%"
+        },
+        {
+          "kategori": "PTN 4",
+          "Porsi pemain": "14.7%",
+          "Kursi tersedia": "16.0%",
+          "Keterisian kursi": "91.7%"
+        },
+        {
+          "kategori": "PTN 5",
+          "Porsi pemain": "4.7%",
+          "Kursi tersedia": "6.0%",
+          "Keterisian kursi": "77.8%"
+        },
+        {
+          "kategori": "PTN SV",
+          "Porsi pemain": "5.3%",
+          "Kursi tersedia": "6.0%",
+          "Keterisian kursi": "88.9%"
+        },
+        {
+          "kategori": "PTN 6",
+          "Porsi pemain": "13.3%",
+          "Kursi tersedia": "14.0%",
+          "Keterisian kursi": "95.2%"
+        },
+        {
+          "kategori": "PTS 1",
+          "Porsi pemain": "0.0%",
+          "Kursi tersedia": "2.0%",
+          "Keterisian kursi": "0.0%"
+        },
+        {
+          "kategori": "PTS 2",
+          "Porsi pemain": "1.3%",
+          "Kursi tersedia": "4.0%",
+          "Keterisian kursi": "33.3%"
+        },
+        {
+          "kategori": "PTS 3",
+          "Porsi pemain": "0.0%",
+          "Kursi tersedia": "6.0%",
+          "Keterisian kursi": "0.0%"
+        },
+        {
+          "kategori": "PTS 4",
+          "Porsi pemain": "1.3%",
+          "Kursi tersedia": "8.0%",
+          "Keterisian kursi": "16.7%"
+        },
+        {
+          "kategori": "PTS 5",
+          "Porsi pemain": "0.0%",
+          "Kursi tersedia": "10.0%",
+          "Keterisian kursi": "0.0%"
+        },
+        {
+          "kategori": "PTS 6",
+          "Porsi pemain": "40.0%",
+          "Kursi tersedia": "tanpa batas",
+          "Keterisian kursi": "-"
+        },
+        {
+          "kategori": "Tidak diterima",
+          "Porsi pemain": "2.7%",
+          "Kursi tersedia": "-",
+          "Keterisian kursi": "-"
+        }
+      ],
+      "jalur": {
+        "PTS": "42.7%",
+        "SNBP": "14.0%",
+        "Mandiri": "12.0%",
+        "SNBT": "28.7%"
+      }
+    },
+    "200": {
+      "sebaran": [
+        {
+          "kategori": "PTN 1",
+          "Porsi pemain": "2.7%",
+          "Kursi tersedia": "3.0%",
+          "Keterisian kursi": "88.9%"
+        },
+        {
+          "kategori": "PTN 2",
+          "Porsi pemain": "6.5%",
+          "Kursi tersedia": "7.0%",
+          "Keterisian kursi": "92.9%"
+        },
+        {
+          "kategori": "PTN 3",
+          "Porsi pemain": "8.8%",
+          "Kursi tersedia": "12.0%",
+          "Keterisian kursi": "73.6%"
+        },
+        {
+          "kategori": "PTN 4",
+          "Porsi pemain": "9.5%",
+          "Kursi tersedia": "15.0%",
+          "Keterisian kursi": "63.3%"
+        },
+        {
+          "kategori": "PTN 5",
+          "Porsi pemain": "4.8%",
+          "Kursi tersedia": "5.0%",
+          "Keterisian kursi": "96.7%"
+        },
+        {
+          "kategori": "PTN SV",
+          "Porsi pemain": "4.5%",
+          "Kursi tersedia": "5.0%",
+          "Keterisian kursi": "90.0%"
+        },
+        {
+          "kategori": "PTN 6",
+          "Porsi pemain": "10.7%",
+          "Kursi tersedia": "13.0%",
+          "Keterisian kursi": "82.1%"
+        },
+        {
+          "kategori": "PTS 1",
+          "Porsi pemain": "2.0%",
+          "Kursi tersedia": "2.0%",
+          "Keterisian kursi": "100.0%"
+        },
+        {
+          "kategori": "PTS 2",
+          "Porsi pemain": "3.3%",
+          "Kursi tersedia": "4.0%",
+          "Keterisian kursi": "83.3%"
+        },
+        {
+          "kategori": "PTS 3",
+          "Porsi pemain": "0.0%",
+          "Kursi tersedia": "6.0%",
+          "Keterisian kursi": "0.0%"
+        },
+        {
+          "kategori": "PTS 4",
+          "Porsi pemain": "1.2%",
+          "Kursi tersedia": "8.0%",
+          "Keterisian kursi": "14.6%"
+        },
+        {
+          "kategori": "PTS 5",
+          "Porsi pemain": "4.3%",
+          "Kursi tersedia": "10.0%",
+          "Keterisian kursi": "43.3%"
+        },
+        {
+          "kategori": "PTS 6",
+          "Porsi pemain": "31.7%",
+          "Kursi tersedia": "tanpa batas",
+          "Keterisian kursi": "-"
+        },
+        {
+          "kategori": "Tidak diterima",
+          "Porsi pemain": "10.0%",
+          "Kursi tersedia": "-",
+          "Keterisian kursi": "-"
+        }
+      ],
+      "jalur": {
+        "PTS": "42.5%",
+        "SNBP": "9.7%",
+        "SNBT": "24.8%",
+        "Mandiri": "13.0%"
+      }
+    },
+    "1000": {
+      "sebaran": [
+        {
+          "kategori": "PTN 1",
+          "Porsi pemain": "3.0%",
+          "Kursi tersedia": "3.0%",
+          "Keterisian kursi": "98.9%"
+        },
+        {
+          "kategori": "PTN 2",
+          "Porsi pemain": "5.8%",
+          "Kursi tersedia": "7.0%",
+          "Keterisian kursi": "82.9%"
+        },
+        {
+          "kategori": "PTN 3",
+          "Porsi pemain": "9.8%",
+          "Kursi tersedia": "12.0%",
+          "Keterisian kursi": "81.9%"
+        },
+        {
+          "kategori": "PTN 4",
+          "Porsi pemain": "12.2%",
+          "Kursi tersedia": "15.0%",
+          "Keterisian kursi": "81.3%"
+        },
+        {
+          "kategori": "PTN 5",
+          "Porsi pemain": "5.0%",
+          "Kursi tersedia": "5.0%",
+          "Keterisian kursi": "100.0%"
+        },
+        {
+          "kategori": "PTN SV",
+          "Porsi pemain": "5.0%",
+          "Kursi tersedia": "5.0%",
+          "Keterisian kursi": "100.0%"
+        },
+        {
+          "kategori": "PTN 6",
+          "Porsi pemain": "9.6%",
+          "Kursi tersedia": "13.0%",
+          "Keterisian kursi": "73.8%"
+        },
+        {
+          "kategori": "PTS 1",
+          "Porsi pemain": "2.0%",
+          "Kursi tersedia": "2.0%",
+          "Keterisian kursi": "100.0%"
+        },
+        {
+          "kategori": "PTS 2",
+          "Porsi pemain": "3.8%",
+          "Kursi tersedia": "4.0%",
+          "Keterisian kursi": "95.8%"
+        },
+        {
+          "kategori": "PTS 3",
+          "Porsi pemain": "4.0%",
+          "Kursi tersedia": "6.0%",
+          "Keterisian kursi": "66.7%"
+        },
+        {
+          "kategori": "PTS 4",
+          "Porsi pemain": "5.2%",
+          "Kursi tersedia": "8.0%",
+          "Keterisian kursi": "65.0%"
+        },
+        {
+          "kategori": "PTS 5",
+          "Porsi pemain": "8.2%",
+          "Kursi tersedia": "10.0%",
+          "Keterisian kursi": "82.3%"
+        },
+        {
+          "kategori": "PTS 6",
+          "Porsi pemain": "4.0%",
+          "Kursi tersedia": "tanpa batas",
+          "Keterisian kursi": "-"
+        },
+        {
+          "kategori": "Tidak diterima",
+          "Porsi pemain": "22.3%",
+          "Kursi tersedia": "-",
+          "Keterisian kursi": "-"
+        }
+      ],
+      "jalur": {
+        "SNBT": "21.0%",
+        "SNBP": "9.6%",
+        "Mandiri": "19.8%",
+        "PTS": "27.3%"
+      }
+    },
+    "5000": {
+      "sebaran": [
+        {
+          "kategori": "PTN 1",
+          "Porsi pemain": "3.0%",
+          "Kursi tersedia": "3.0%",
+          "Keterisian kursi": "100.0%"
+        },
+        {
+          "kategori": "PTN 2",
+          "Porsi pemain": "6.8%",
+          "Kursi tersedia": "7.0%",
+          "Keterisian kursi": "96.9%"
+        },
+        {
+          "kategori": "PTN 3",
+          "Porsi pemain": "11.6%",
+          "Kursi tersedia": "12.0%",
+          "Keterisian kursi": "96.5%"
+        },
+        {
+          "kategori": "PTN 4",
+          "Porsi pemain": "14.7%",
+          "Kursi tersedia": "15.0%",
+          "Keterisian kursi": "98.1%"
+        },
+        {
+          "kategori": "PTN 5",
+          "Porsi pemain": "5.0%",
+          "Kursi tersedia": "5.0%",
+          "Keterisian kursi": "100.0%"
+        },
+        {
+          "kategori": "PTN SV",
+          "Porsi pemain": "5.0%",
+          "Kursi tersedia": "5.0%",
+          "Keterisian kursi": "100.0%"
+        },
+        {
+          "kategori": "PTN 6",
+          "Porsi pemain": "6.8%",
+          "Kursi tersedia": "13.0%",
+          "Keterisian kursi": "52.2%"
+        },
+        {
+          "kategori": "PTS 1",
+          "Porsi pemain": "2.0%",
+          "Kursi tersedia": "2.0%",
+          "Keterisian kursi": "100.0%"
+        },
+        {
+          "kategori": "PTS 2",
+          "Porsi pemain": "4.0%",
+          "Kursi tersedia": "4.0%",
+          "Keterisian kursi": "100.0%"
+        },
+        {
+          "kategori": "PTS 3",
+          "Porsi pemain": "3.2%",
+          "Kursi tersedia": "6.0%",
+          "Keterisian kursi": "53.7%"
+        },
+        {
+          "kategori": "PTS 4",
+          "Porsi pemain": "5.3%",
+          "Kursi tersedia": "8.0%",
+          "Keterisian kursi": "66.8%"
+        },
+        {
+          "kategori": "PTS 5",
+          "Porsi pemain": "8.8%",
+          "Kursi tersedia": "10.0%",
+          "Keterisian kursi": "88.4%"
+        },
+        {
+          "kategori": "PTS 6",
+          "Porsi pemain": "3.6%",
+          "Kursi tersedia": "tanpa batas",
+          "Keterisian kursi": "-"
+        },
+        {
+          "kategori": "Tidak diterima",
+          "Porsi pemain": "20.1%",
+          "Kursi tersedia": "-",
+          "Keterisian kursi": "-"
+        }
+      ],
+      "jalur": {
+        "SNBT": "25.8%",
+        "PTS": "27.0%",
+        "SNBP": "9.4%",
+        "Mandiri": "17.7%"
+      }
+    }
+  }
+}
