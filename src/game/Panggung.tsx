@@ -11,6 +11,7 @@ import {
   type TokohId,
 } from "../engine";
 import { Avatar } from "./AdeganLayar";
+import { GAMBAR_TEMPAT } from "./asetGambar";
 import { Karakter, type Pose } from "./Karakter";
 import { Latar, LATAR_LENGKAP, type IsiKamar } from "./Latar";
 
@@ -176,6 +177,7 @@ export function Panggung({
   const pose = adegan ? adegan.pose : poseDiam;
   const hujan = !!cuaca?.hujan;
   const gelap = !!cuaca?.matiLampu && malam && tempat === "rumah";
+  const gambarLatar = GAMBAR_TEMPAT[tempat];
   return (
     <section
       className="relative h-56 overflow-hidden rounded-3xl border-[3px] border-navy shadow-[5px_5px_0_var(--color-navy)]"
@@ -185,58 +187,85 @@ export function Panggung({
       }}
       aria-label={`${judul}${adegan ? `: ${adegan.teks}` : ""}`}
     >
-      {/* bintang malam */}
-      {malam &&
-        [12, 28, 47, 66, 81, 90, 36, 58].map((x, i) => (
+      {gambarLatar ? (
+        <>
+          <img
+            src={gambarLatar}
+            alt=""
+            aria-hidden
+            loading={foto ? "lazy" : "eager"}
+            decoding="async"
+            className="pointer-events-none absolute inset-0 h-full w-full object-cover object-center"
+          />
+          {fase === "sore" && (
+            <div
+              className="pointer-events-none absolute inset-0 bg-[#FF8A3D]/20 mix-blend-multiply"
+              aria-hidden
+            />
+          )}
+          {malam && !gelap && (
+            <div
+              className="pointer-events-none absolute inset-0 bg-[#0E153A]/55"
+              aria-hidden
+            />
+          )}
+        </>
+      ) : (
+        <>
+          {/* bintang malam */}
+          {malam &&
+            [12, 28, 47, 66, 81, 90, 36, 58].map((x, i) => (
+              <span
+                key={i}
+                className={`${foto ? "" : "anim-kedip "}absolute size-1 rounded-full bg-white`}
+                style={{
+                  left: `${x}%`,
+                  top: `${8 + ((i * 17) % 34)}%`,
+                  animationDelay: `${i * 0.35}s`,
+                }}
+                aria-hidden
+              />
+            ))}
+          {/* matahari / bulan */}
           <span
-            key={i}
-            className={`${foto ? "" : "anim-kedip "}absolute size-1 rounded-full bg-white`}
+            className={`absolute left-0 top-0 text-3xl ${foto ? "" : "transition-transform duration-700 ease-out"}`}
             style={{
-              left: `${x}%`,
-              top: `${8 + ((i * 17) % 34)}%`,
-              animationDelay: `${i * 0.35}s`,
+              transform: `translate3d(calc(${kiri}cqw - 50%), calc(${tinggi}cqh - 50%), 0)`,
             }}
             aria-hidden
+          >
+            {malam ? "🌙" : "☀️"}
+          </span>
+          {/* dinding ruangan (berjendela) untuk tempat di dalam ruangan */}
+          <Latar
+            tempat={tempat}
+            fase={fase}
+            giliran={giliran}
+            judul={judul}
+            kamar={kamar}
           />
-        ))}
-      {/* matahari / bulan */}
-      <span
-        className={`absolute left-0 top-0 text-3xl ${foto ? "" : "transition-transform duration-700 ease-out"}`}
-        style={{
-          transform: `translate3d(calc(${kiri}cqw - 50%), calc(${tinggi}cqh - 50%), 0)`,
-        }}
-        aria-hidden
-      >
-        {malam ? "🌙" : "☀️"}
-      </span>
-      {/* dinding ruangan (berjendela) untuk tempat di dalam ruangan */}
-      <Latar
-        tempat={tempat}
-        fase={fase}
-        giliran={giliran}
-        judul={judul}
-        kamar={kamar}
-      />
-      {/* lantai & properti tempat */}
-      <div
-        className="absolute inset-x-0 bottom-0 h-14 border-t-[3px] border-navy/20"
-        style={{ background: LANTAI[tempat] ?? "#E8E8EE" }}
-        aria-hidden
-      />
-      {!LATAR_LENGKAP.has(tempat) && (
-        <>
-          <span
-            className="absolute bottom-10 left-4 text-5xl opacity-80"
+          {/* lantai & properti tempat */}
+          <div
+            className="absolute inset-x-0 bottom-0 h-14 border-t-[3px] border-navy/20"
+            style={{ background: LANTAI[tempat] ?? "#E8E8EE" }}
             aria-hidden
-          >
-            {props[0]}
-          </span>
-          <span
-            className="absolute bottom-9 right-5 text-4xl opacity-80"
-            aria-hidden
-          >
-            {props[1] ?? props[0]}
-          </span>
+          />
+          {!LATAR_LENGKAP.has(tempat) && (
+            <>
+              <span
+                className="absolute bottom-10 left-4 text-5xl opacity-80"
+                aria-hidden
+              >
+                {props[0]}
+              </span>
+              <span
+                className="absolute bottom-9 right-5 text-4xl opacity-80"
+                aria-hidden
+              >
+                {props[1] ?? props[0]}
+              </span>
+            </>
+          )}
         </>
       )}
       {/* judul tempat & waktu */}
