@@ -1,6 +1,6 @@
 // Simulasi balancing Siswa Verse.
 // Jalankan: npx tsx sim/run.ts [eksperimen]
-import { writeFileSync } from "node:fs";
+import { mkdirSync, writeFileSync } from "node:fs";
 import {
   buatAngkatanBot,
   buatKatalog,
@@ -272,7 +272,9 @@ if (mode === "semua" || mode === "n") {
   out.n = hasilN;
 }
 
+const dirHasil = new URL("./hasil/", import.meta.url);
+mkdirSync(dirHasil, { recursive: true });
 writeFileSync(
-  new URL(`./hasil-${mode}.json`, import.meta.url),
+  new URL(`./hasil/hasil-${mode}.json`, import.meta.url),
   JSON.stringify(out, null, 2),
 );

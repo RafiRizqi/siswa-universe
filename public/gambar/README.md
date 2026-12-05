@@ -1,6 +1,6 @@
 # Aset Gambar Siswa Verse
 
-Semua gambar statis diletakkan di bawah `public/gambar/` dan didaftarkan di `src/game/asetGambar.ts`.
+Semua gambar statis diletakkan di bawah `public/gambar/` dan didaftarkan di `src/lib/asetGambar.ts`.
 
 ## Struktur Folder
 - `tempat/` — Latar tempat (rasio ideal 16:9 / 358×224)

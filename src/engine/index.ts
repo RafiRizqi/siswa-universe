@@ -1,7 +1,7 @@
-import { botKebijakan, profilAcak } from "./bots";
-import type { Katalog } from "./catalog";
+import { botKebijakan, profilAcak } from "./simulasi/bots";
+import type { Katalog } from "./data/catalog";
 import type { Config } from "./config";
-import { buatPemain } from "./player";
+import { buatPemain } from "./simulasi/player";
 import { Rng } from "./rng";
 import {
   Angkatan,
@@ -9,20 +9,20 @@ import {
   EKONOMI_ACAK,
   type Agen,
   type StatAngkatan,
-} from "./season";
+} from "./simulasi/season";
 import type { Bonus, Rumpun } from "./types";
 
 export * from "./types";
 export * from "./config";
-export * from "./catalog";
-export * from "./player";
-export * from "./dinamika";
-export * from "./modifier";
-export * from "./tempat";
-export * from "./harian";
-export * from "./selection";
-export * from "./season";
-export * from "./bots";
+export * from "./data/catalog";
+export * from "./simulasi/player";
+export * from "./simulasi/dinamika";
+export * from "./simulasi/modifier";
+export * from "./data/tempat";
+export * from "./simulasi/harian";
+export * from "./simulasi/selection";
+export * from "./simulasi/season";
+export * from "./simulasi/bots";
 export { Rng } from "./rng";
 
 const NAMA_DEPAN = [
@@ -100,8 +100,8 @@ export function buatAngkatanBot(
     agen.push(buatAgenBot(kat, cfg, rng, i));
   return new Angkatan(kat, cfg, agen, lalu);
 }
-export * from "./perlengkapan";
-export * from "./cerita";
+export * from "./data/perlengkapan";
+export * from "./data/cerita";
 export * from "./kalender";
-export * from "./soal";
-export * from "./soalGen";
+export * from "./data/soal";
+export * from "./data/soalGen";

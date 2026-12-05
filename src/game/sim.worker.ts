@@ -1,5 +1,5 @@
 import { hitungAngkatanLalu } from "./angkatanLalu";
-import type { TantanganId } from "../engine/modifier";
+import type { TantanganId } from "../engine/simulasi/modifier";
 
 interface PesanMasuk {
   id: number;

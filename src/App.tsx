@@ -7,11 +7,11 @@ import {
   useRef,
   useState,
 } from "react";
-import { buatKatalog } from "./engine/catalog";
-import { deskripsiBonus } from "./engine/perlengkapan";
+import { buatKatalog } from "./engine/data/catalog";
+import { deskripsiBonus } from "./engine/data/perlengkapan";
 import type { Aksi, Hasil } from "./engine/types";
-import { Beranda } from "./game/Beranda";
-import { Karakter } from "./game/Karakter";
+import { Beranda } from "./screens/Beranda";
+import { Karakter } from "./components/Karakter";
 import { hitungGelar, kosmetikById } from "./game/meta";
 import {
   bonusProfil,
@@ -28,83 +28,83 @@ import {
 } from "./game/profil";
 import type { LaporanMinggu, OpsiKarakter, Sesi } from "./game/sesi";
 import { mingguDariSimpanan, VERSI_SIMPANAN } from "./game/simpanan";
-import { bunyi, setGetar, setSuara } from "./game/suara";
+import { bunyi, setGetar, setSuara } from "./lib/suara";
 import { catatAksi, catatBerhenti } from "./game/tesMain";
-import { labelBulan } from "./game/teks";
-import { TIPS } from "./game/tips";
+import { labelBulan } from "./lib/teks";
+import { TIPS } from "./lib/tips";
 import {
   AngkaMelayang,
   PengaturanCtx,
   TransisiMinggu,
   useDialogA11y,
   type Delta,
-} from "./game/ui";
+} from "./components/ui";
 
 const AdeganLayar = lazy(() =>
-  import("./game/AdeganLayar").then((m) => ({ default: m.AdeganLayar })),
+  import("./screens/AdeganLayar").then((m) => ({ default: m.AdeganLayar })),
 );
 const Akhir = lazy(() =>
-  import("./game/Akhir").then((m) => ({ default: m.Akhir })),
+  import("./screens/Akhir").then((m) => ({ default: m.Akhir })),
 );
 const Gacha = lazy(() =>
-  import("./game/Gacha").then((m) => ({ default: m.Gacha })),
+  import("./screens/Gacha").then((m) => ({ default: m.Gacha })),
 );
 const HariHLayar = lazy(() =>
-  import("./game/HariHLayar").then((m) => ({ default: m.HariHLayar })),
+  import("./screens/HariHLayar").then((m) => ({ default: m.HariHLayar })),
 );
 const HpSheet = lazy(() =>
-  import("./game/HpSheet").then((m) => ({ default: m.HpSheet })),
+  import("./components/HpSheet").then((m) => ({ default: m.HpSheet })),
 );
 const KoleksiKampus = lazy(() =>
-  import("./game/KoleksiKampus").then((m) => ({ default: m.KoleksiKampus })),
+  import("./screens/KoleksiKampus").then((m) => ({ default: m.KoleksiKampus })),
 );
 const LaporanSheet = lazy(() =>
-  import("./game/LaporanSheet").then((m) => ({ default: m.LaporanSheet })),
+  import("./components/LaporanSheet").then((m) => ({ default: m.LaporanSheet })),
 );
 const MainLayar = lazy(() =>
-  import("./game/MainLayar").then((m) => ({ default: m.MainLayar })),
+  import("./screens/MainLayar").then((m) => ({ default: m.MainLayar })),
 );
 const ModeKelas = lazy(() =>
-  import("./game/ModeKelas").then((m) => ({ default: m.ModeKelas })),
+  import("./screens/ModeKelas").then((m) => ({ default: m.ModeKelas })),
 );
 const AlbumLayar = lazy(() =>
-  import("./game/AlbumLayar").then((m) => ({ default: m.AlbumLayar })),
+  import("./screens/AlbumLayar").then((m) => ({ default: m.AlbumLayar })),
 );
 const AchievementLayar = lazy(() =>
-  import("./game/Menu").then((m) => ({ default: m.AchievementLayar })),
+  import("./screens/Menu").then((m) => ({ default: m.AchievementLayar })),
 );
 const Keluar = lazy(() =>
-  import("./game/Menu").then((m) => ({ default: m.Keluar })),
+  import("./screens/Menu").then((m) => ({ default: m.Keluar })),
 );
 const Konfirmasi = lazy(() =>
-  import("./game/Menu").then((m) => ({ default: m.Konfirmasi })),
+  import("./screens/Menu").then((m) => ({ default: m.Konfirmasi })),
 );
 const Kredit = lazy(() =>
-  import("./game/Menu").then((m) => ({ default: m.Kredit })),
+  import("./screens/Menu").then((m) => ({ default: m.Kredit })),
 );
 const Pengaturan = lazy(() =>
-  import("./game/Menu").then((m) => ({ default: m.Pengaturan })),
+  import("./screens/Menu").then((m) => ({ default: m.Pengaturan })),
 );
 const RekorLayar = lazy(() =>
-  import("./game/Menu").then((m) => ({ default: m.RekorLayar })),
+  import("./screens/Menu").then((m) => ({ default: m.RekorLayar })),
 );
 const MulaiLayar = lazy(() =>
-  import("./game/MulaiLayar").then((m) => ({ default: m.MulaiLayar })),
+  import("./screens/MulaiLayar").then((m) => ({ default: m.MulaiLayar })),
 );
 const PilihProdi = lazy(() =>
-  import("./game/PilihProdi").then((m) => ({ default: m.PilihProdi })),
+  import("./screens/PilihProdi").then((m) => ({ default: m.PilihProdi })),
 );
 const ProfilLayar = lazy(() =>
-  import("./game/ProfilLayar").then((m) => ({ default: m.ProfilLayar })),
+  import("./screens/ProfilLayar").then((m) => ({ default: m.ProfilLayar })),
 );
 const QuizLayar = lazy(() =>
-  import("./game/QuizLayar").then((m) => ({ default: m.QuizLayar })),
+  import("./screens/QuizLayar").then((m) => ({ default: m.QuizLayar })),
 );
 const Rapor = lazy(() =>
-  import("./game/Rapor").then((m) => ({ default: m.Rapor })),
+  import("./screens/Rapor").then((m) => ({ default: m.Rapor })),
 );
 const StatistikLayar = lazy(() =>
-  import("./game/StatistikLayar").then((m) => ({ default: m.StatistikLayar })),
+  import("./screens/StatistikLayar").then((m) => ({ default: m.StatistikLayar })),
 );
 
 type Layar =
@@ -384,7 +384,7 @@ export default function App() {
     if (helperRunRef.current) return;
     const [chatMod, ceritaMod] = await Promise.all([
       import("./game/chat"),
-      import("./engine/cerita"),
+      import("./engine/data/cerita"),
     ]);
     helperRunRef.current = {
       chatMinggu: chatMod.chatMinggu,

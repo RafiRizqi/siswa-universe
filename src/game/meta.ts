@@ -1,7 +1,7 @@
 // Meta-progresi tanpa pengaruh ke stat: kosmetik, gelar, milestone koleksi, peringkat angkatan.
 import { Rng } from "../engine/rng";
 import { SUBTES, type Kategori } from "../engine/types";
-import type { Katalog } from "../engine/catalog";
+import type { Katalog } from "../engine/data/catalog";
 import type { Sesi } from "./sesi";
 
 // ---------------------------------------------------------------- kosmetik

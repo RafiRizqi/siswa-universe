@@ -1,9 +1,9 @@
 // Album SMA: foto kenangan (polaroid) yang terkumpul dari perjalanan setiap run.
 // Setiap foto punya syarat yang bisa dicek dari keadaan run; foto tersimpan permanen di profil.
-import { cuacaHari, hariDalamMinggu, type FaseId } from "../engine/cuaca";
-import type { TempatId } from "../engine/tempat";
+import { cuacaHari, hariDalamMinggu, type FaseId } from "../engine/simulasi/cuaca";
+import type { TempatId } from "../engine/data/tempat";
 import type { TokohId } from "../engine/types";
-import type { PoseKarakter } from "./Panggung";
+import type { PoseKarakter } from "../components/Panggung";
 import type { Sesi } from "./sesi";
 
 export interface FotoAlbum {

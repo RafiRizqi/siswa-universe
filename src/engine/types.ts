@@ -120,7 +120,7 @@ export interface Pemain {
   latar: LatarId;
   daerah: DaerahId;
   log: string[]; // ringkasan peristiwa terbaru
-  harian?: import("./harian").StatusHarian; // hanya pemain manusia: hari, giliran, energi, target, tas
+  harian?: import("./simulasi/harian").StatusHarian; // hanya pemain manusia: hari, giliran, energi, target, tas
   // hasil ujian
   nilaiRapor?: number;
   nilaiTKA?: number;

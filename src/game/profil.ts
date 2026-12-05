@@ -12,11 +12,11 @@ import {
   type HasilTarik,
   type Item,
   type SlotAlat,
-} from "../engine/perlengkapan";
+} from "../engine/data/perlengkapan";
 import { Rng } from "../engine/rng";
 import { SUBTES, type Bonus, type Jalur } from "../engine/types";
-import type { Katalog } from "../engine/catalog";
-import { tentukanEnding, type Ending } from "../engine/ending";
+import type { Katalog } from "../engine/data/catalog";
+import { tentukanEnding, type Ending } from "../engine/data/ending";
 import {
   hitungGelar,
   konteksKoleksi,
