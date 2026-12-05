@@ -1,5 +1,6 @@
 // Panggung: adegan kecil yang menunjukkan waktu (pagi/sore/malam), tempat, dan karakter
 // yang bereaksi sesuai keadaan & aksi yang sedang dikerjakan.
+import { useState } from "react";
 import {
   TEMPAT,
   TOKOH,
@@ -178,6 +179,8 @@ export function Panggung({
   const hujan = !!cuaca?.hujan;
   const gelap = !!cuaca?.matiLampu && malam && tempat === "rumah";
   const gambarLatar = GAMBAR_TEMPAT[tempat];
+  const [gagalUrl, setGagalUrl] = useState<string | null>(null);
+  const tampilGambar = !!gambarLatar && gagalUrl !== gambarLatar;
   return (
     <section
       className="relative h-56 overflow-hidden rounded-3xl border-[3px] border-navy shadow-[5px_5px_0_var(--color-navy)]"
@@ -187,14 +190,18 @@ export function Panggung({
       }}
       aria-label={`${judul}${adegan ? `: ${adegan.teks}` : ""}`}
     >
-      {gambarLatar ? (
+      {tampilGambar ? (
         <>
           <img
             src={gambarLatar}
             alt=""
             aria-hidden
+            width={960}
+            height={536}
             loading={foto ? "lazy" : "eager"}
+            fetchPriority={foto ? "low" : "high"}
             decoding="async"
+            onError={() => setGagalUrl(gambarLatar)}
             className="pointer-events-none absolute inset-0 h-full w-full object-cover object-center"
           />
           {fase === "sore" && (

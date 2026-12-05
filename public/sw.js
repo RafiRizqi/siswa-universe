@@ -1,5 +1,5 @@
 // Service worker: network-first untuk navigasi, cache-first untuk aset ber-hash, SWR untuk statis lainnya.
-const CACHE_STATIS = 'siswa-verse-static-v2';
+const CACHE_STATIS = 'siswa-verse-static-v3';
 const CACHE_ASET = 'siswa-verse-assets-v2';
 const DAFTAR_CACHE = new Set([CACHE_STATIS, CACHE_ASET]);
 const PRA_CACHE = ['/manifest.webmanifest', '/icon.svg', '/apple-touch-icon.png'];

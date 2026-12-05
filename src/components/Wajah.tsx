@@ -1,6 +1,7 @@
 // Wajah tokoh cerita (vektor sederhana) dengan ekspresi. Dipakai di avatar, adegan komik, dan kota.
-import { useId } from "react";
+import { useId, useState } from "react";
 import { TOKOH, type Pembicara } from "../engine";
+import { GAMBAR_TOKOH } from "../lib/asetGambar";
 
 export type Ekspresi = "biasa" | "senang" | "sedih" | "kaget" | "serius";
 
@@ -181,7 +182,29 @@ export function Wajah({
   bingkai?: boolean;
 }) {
   const clipId = useId();
+  const [gagalUrl, setGagalUrl] = useState<string | null>(null);
   const t = TOKOH[siapa];
+  const gambar = GAMBAR_TOKOH[siapa];
+  if (gambar && gagalUrl !== gambar) {
+    return (
+      <span
+        className={`relative inline-block overflow-hidden rounded-full ${bingkai ? "border-[2.5px] border-navy" : ""} ${className}`}
+        style={{ backgroundColor: t.warna }}
+        aria-hidden
+      >
+        <img
+          src={gambar}
+          alt=""
+          width={256}
+          height={256}
+          loading="lazy"
+          decoding="async"
+          onError={() => setGagalUrl(gambar)}
+          className="h-full w-full object-cover object-top"
+        />
+      </span>
+    );
+  }
   if (siapa === "narasi")
     return (
       <svg viewBox="0 0 100 100" className={className} aria-hidden>
